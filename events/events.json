@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "evt-mxi5qwvc-p6almi",
+    "title": "SCA - HOA Quarterly Meeting 🕖",
+    "host": "SCA Board of Directors",
+    "dateMode": "picker",
+    "start": "2026-12-15T19:00",
+    "end": "2026-12-15T20:15",
+    "startText": "",
+    "endText": "",
+    "location": "1 Cielo Dr, Dover, NH 03820",
+    "showMap": true,
+    "heroImage": "images/hoa-meeting2.png",
+    "heroOverlayOpacity": 0,
+    "hideTitleOnHero": true,
+    "description": "SCA - HOA Quarterly Meeting - Come Join us! Your voice matters! 🗣️",
+    "rsvpContact": "",
+    "rainDate": "",
+    "allowMaybe": true,
+    "rsvpYes": 0,
+    "rsvpMaybe": 0,
+    "rsvpNo": 0,
+    "canceled": false,
+    "canceledAt": "",
+    "sendReminder": true,
+    "notifyOnCancel": true,
+    "sendInvite": false,
+    "reminderSent": false,
+    "inviteSent": false,
+    "inviteEmailsEnc": ""
+  }
+]
